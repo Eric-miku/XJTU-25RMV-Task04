@@ -1,0 +1,11 @@
+# GenICam 缓存文件，不需要上传
+task_4/$(ALLUSERSPROFILE)/GenICam/xml/cache/
+
+# 构建文件夹
+build/
+install/
+log/
+
+# 临时文件
+*.log
+*.tmp
